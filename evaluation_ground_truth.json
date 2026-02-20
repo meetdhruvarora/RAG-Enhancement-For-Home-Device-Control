@@ -1,0 +1,544 @@
+{
+  "metadata": {
+    "dataset_name": "SmartThings GraphRAG Evaluation Dataset",
+    "source_file": "House Context.txt",
+    "total_commands": 45,
+    "created_date": "2025-11-19",
+    "description": "Ground truth dataset for evaluating GraphRAG smart home command system"
+  },
+  "commands": [
+    {
+      "id": "EXP_SINGLE_001",
+      "command": "Turn off the AC in the living room",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_35"],
+        "device_names": ["AC"],
+        "device_types": ["AirConditioner"],
+        "room": "Living room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_002",
+      "command": "Turn on the TV in the family room",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_21"],
+        "device_names": ["Samsung S95BA 55 TV"],
+        "device_types": ["Television"],
+        "room": "Family room",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_003",
+      "command": "Switch off the heater in the bedroom",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_1"],
+        "device_names": ["eWeLink Outlet Heater"],
+        "device_types": ["Thermostat"],
+        "room": "Bed Room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_004",
+      "command": "Turn on the camera",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_34"],
+        "device_names": ["Camera"],
+        "device_types": ["Camera"],
+        "room": "Living room",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_005",
+      "command": "Lock the door",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_15"],
+        "device_names": ["Door Lock"],
+        "device_types": ["SmartLock"],
+        "room": "Entrance",
+        "action": "lock",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_006",
+      "command": "Turn off the Philips Light in the bedroom",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_29"],
+        "device_names": ["Philips Light"],
+        "device_types": ["Light"],
+        "room": "Bed Room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_007",
+      "command": "Turn on the smart monitor in the study",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_10"],
+        "device_names": ["43 Odyssey Neo G7"],
+        "device_types": ["SmartMonitor"],
+        "room": "Study",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_008",
+      "command": "Turn off the motion sensor in the study",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_14"],
+        "device_names": ["Motion Sensor"],
+        "device_types": ["MotionSensor"],
+        "room": "Study",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_009",
+      "command": "Turn on the thermostat in the hallway",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_16"],
+        "device_names": ["Park Family Ecobee"],
+        "device_types": ["Thermostat"],
+        "room": "1st Floor Hallway",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_SINGLE_010",
+      "command": "Turn off the switch in the bedroom",
+      "category": "explicit_single",
+      "ground_truth": {
+        "devices": ["device_2"],
+        "device_names": ["eWeLink Outlet Mirror"],
+        "device_types": ["Switch"],
+        "room": "Bed Room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_MULTI_001",
+      "command": "Turn off all TVs in the house",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_21", "device_28", "device_32"],
+        "device_names": ["Samsung S95BA 55 TV", "TV", "Samsung QN90AA 65 TV"],
+        "device_types": ["Television"],
+        "rooms": ["Family room", "Living room"],
+        "action": "turn_off",
+        "intent_type": "explicit",
+        "scope": "global"
+      }
+    },
+    {
+      "id": "EXP_MULTI_002",
+      "command": "Turn on all lights in the study",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_6", "device_8"],
+        "device_names": ["Samsung Bulb", "Philips Light"],
+        "device_types": ["Light"],
+        "room": "Study",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_MULTI_003",
+      "command": "Turn off all smart plugs in the living room",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_30", "device_31"],
+        "device_names": ["eWeLink Outlet", "SmartThings Outlet"],
+        "device_types": ["SmartPlug"],
+        "room": "Living room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_MULTI_004",
+      "command": "Turn off all devices in the bedroom",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_1", "device_2", "device_11", "device_29"],
+        "device_names": ["eWeLink Outlet Heater", "eWeLink Outlet Mirror", "AC", "Philips Light"],
+        "device_types": ["Thermostat", "Switch", "AirConditioner", "Light"],
+        "room": "Bed Room",
+        "action": "turn_off",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_MULTI_005",
+      "command": "Turn on all smart plugs in the family room",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_19", "device_20", "device_23"],
+        "device_names": ["Family Room Sofa Outlet", "SmartThings Outlet", "SmartThings Outlet"],
+        "device_types": ["SmartPlug"],
+        "room": "Family room",
+        "action": "turn_on",
+        "intent_type": "explicit"
+      }
+    },
+    {
+      "id": "EXP_MULTI_006",
+      "command": "Turn off all air conditioners in the house",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_11", "device_35"],
+        "device_names": ["AC", "AC"],
+        "device_types": ["AirConditioner"],
+        "rooms": ["Bed Room", "Living room"],
+        "action": "turn_off",
+        "intent_type": "explicit",
+        "scope": "global"
+      }
+    },
+    {
+      "id": "EXP_MULTI_007",
+      "command": "Turn off all thermostats",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_1", "device_16"],
+        "device_names": ["eWeLink Outlet Heater", "Park Family Ecobee"],
+        "device_types": ["Thermostat"],
+        "rooms": ["Bed Room", "1st Floor Hallway"],
+        "action": "turn_off",
+        "intent_type": "explicit",
+        "scope": "global"
+      }
+    },
+    {
+      "id": "EXP_MULTI_008",
+      "command": "Turn off all motion sensors",
+      "category": "explicit_multi",
+      "ground_truth": {
+        "devices": ["device_14", "device_22", "device_25"],
+        "device_names": ["Motion Sensor", "Motion Sensor", "Motion Sensor3"],
+        "device_types": ["MotionSensor"],
+        "rooms": ["Study", "Family room", "Trinity Room"],
+        "action": "turn_off",
+        "intent_type": "explicit",
+        "scope": "global"
+      }
+    },
+    {
+      "id": "IMPLICIT_001",
+      "command": "I feel hot, cool me down",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_11", "device_35"],
+        "device_names": ["AC", "AC"],
+        "device_types": ["AirConditioner"],
+        "capability": "cooling",
+        "action": "cool",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_002",
+      "command": "Check for water leaks",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_3", "device_18"],
+        "device_names": ["Water Leak Sensor", "Water Leak Sensor"],
+        "device_types": ["LeakSensor"],
+        "capability": "water_detection",
+        "action": "monitor",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_003",
+      "command": "I need more light",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_6", "device_8", "device_29"],
+        "device_names": ["Samsung Bulb", "Philips Light", "Philips Light"],
+        "device_types": ["Light"],
+        "capability": "illumination",
+        "action": "turn_on",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_004",
+      "command": "Make it warmer",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_1", "device_16"],
+        "device_names": ["eWeLink Outlet Heater", "Park Family Ecobee"],
+        "device_types": ["Thermostat"],
+        "capability": "heating",
+        "action": "heat",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_005",
+      "command": "I want to watch something",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_21", "device_28", "device_32"],
+        "device_names": ["Samsung S95BA 55 TV", "TV", "Samsung QN90AA 65 TV"],
+        "device_types": ["Television"],
+        "capability": "entertainment",
+        "action": "turn_on",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_006",
+      "command": "Check if anyone is in the study",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_14"],
+        "device_names": ["Motion Sensor"],
+        "device_types": ["MotionSensor"],
+        "room": "Study",
+        "capability": "presence_detection",
+        "action": "check",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_007",
+      "command": "Secure the house",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_15", "device_34"],
+        "device_names": ["Door Lock", "Camera"],
+        "device_types": ["SmartLock", "Camera"],
+        "capability": "security",
+        "action": "secure",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_008",
+      "command": "Save energy in the house",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_6", "device_8", "device_29", "device_21", "device_28", "device_32", "device_19", "device_20", "device_23", "device_30", "device_31", "device_11", "device_35"],
+        "device_names": ["Samsung Bulb", "Philips Light", "Philips Light", "Samsung S95BA 55 TV", "TV", "Samsung QN90AA 65 TV", "Family Room Sofa Outlet", "SmartThings Outlet", "SmartThings Outlet", "eWeLink Outlet", "SmartThings Outlet", "AC", "AC"],
+        "device_types": ["Light", "Television", "SmartPlug", "AirConditioner"],
+        "capability": "energy_management",
+        "action": "turn_off",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_009",
+      "command": "Check for water damage risks",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_3", "device_18"],
+        "device_names": ["Water Leak Sensor", "Water Leak Sensor"],
+        "device_types": ["LeakSensor"],
+        "capability": "water_detection",
+        "action": "monitor",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "IMPLICIT_010",
+      "command": "I'm too cold",
+      "category": "implicit",
+      "ground_truth": {
+        "devices": ["device_1", "device_16"],
+        "device_names": ["eWeLink Outlet Heater", "Park Family Ecobee"],
+        "device_types": ["Thermostat"],
+        "capability": "heating",
+        "action": "heat",
+        "intent_type": "implicit"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_001",
+      "command": "Prepare the bedroom for sleep",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_29", "action": "turn_off", "priority": 1},
+          {"id": "device_11", "action": "cool_19", "priority": 2},
+          {"id": "device_1", "action": "turn_off", "priority": 3}
+        ],
+        "scenario": "sleep_comfort",
+        "room": "Bed Room",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_002",
+      "command": "Set up movie night in the living room",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_28", "action": "turn_on", "priority": 1},
+          {"id": "device_32", "action": "turn_on", "priority": 1},
+          {"id": "device_35", "action": "cool_21", "priority": 3},
+          {"id": "device_30", "action": "turn_on", "priority": 2},
+          {"id": "device_31", "action": "turn_on", "priority": 2}
+        ],
+        "scenario": "movie_night",
+        "room": "Living room",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_003",
+      "command": "I'm going to work in the study",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_6", "action": "turn_on_bright", "priority": 1},
+          {"id": "device_8", "action": "turn_on_bright", "priority": 1},
+          {"id": "device_10", "action": "turn_on", "priority": 1}
+        ],
+        "scenario": "work_mode",
+        "room": "Study",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_004",
+      "command": "I'm leaving the house",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_6", "action": "turn_off", "priority": 1},
+          {"id": "device_8", "action": "turn_off", "priority": 1},
+          {"id": "device_29", "action": "turn_off", "priority": 1},
+          {"id": "device_21", "action": "turn_off", "priority": 1},
+          {"id": "device_28", "action": "turn_off", "priority": 1},
+          {"id": "device_32", "action": "turn_off", "priority": 1},
+          {"id": "device_19", "action": "turn_off", "priority": 2},
+          {"id": "device_20", "action": "turn_off", "priority": 2},
+          {"id": "device_23", "action": "turn_off", "priority": 2},
+          {"id": "device_30", "action": "turn_off", "priority": 2},
+          {"id": "device_31", "action": "turn_off", "priority": 2},
+          {"id": "device_11", "action": "turn_off", "priority": 2},
+          {"id": "device_35", "action": "turn_off", "priority": 2}
+        ],
+        "scenario": "energy_saving",
+        "scope": "global",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_005",
+      "command": "It's too warm in here",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_11", "action": "cool_18", "priority": 1},
+          {"id": "device_35", "action": "cool_18", "priority": 1},
+          {"id": "device_1", "action": "turn_off", "priority": 2},
+          {"id": "device_16", "action": "turn_off", "priority": 2}
+        ],
+        "scenario": "feeling_hot",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_006",
+      "command": "It's freezing cold",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_1", "action": "heat_23", "priority": 1},
+          {"id": "device_16", "action": "heat_23", "priority": 1},
+          {"id": "device_11", "action": "turn_off", "priority": 2},
+          {"id": "device_35", "action": "turn_off", "priority": 2}
+        ],
+        "scenario": "feeling_cold",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_007",
+      "command": "Activate security mode",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_15", "action": "lock", "priority": 1},
+          {"id": "device_34", "action": "turn_on", "priority": 1},
+          {"id": "device_14", "action": "activate", "priority": 2},
+          {"id": "device_22", "action": "activate", "priority": 2},
+          {"id": "device_25", "action": "activate", "priority": 2}
+        ],
+        "scenario": "security_mode",
+        "scope": "global",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_008",
+      "command": "Make the bedroom comfortable for sleep",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_29", "action": "turn_off", "priority": 1},
+          {"id": "device_11", "action": "cool_19", "priority": 2},
+          {"id": "device_1", "action": "turn_off", "priority": 3}
+        ],
+        "scenario": "sleep_comfort",
+        "room": "Bed Room",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_009",
+      "command": "Prepare for movie time",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_21", "action": "turn_on", "priority": 1},
+          {"id": "device_22", "action": "dim_30", "priority": 2}
+        ],
+        "scenario": "movie_night",
+        "room": "Family room",
+        "intent_type": "ambiguous"
+      }
+    },
+    {
+      "id": "AMBIGUOUS_010",
+      "command": "Get the study ready for work",
+      "category": "ambiguous",
+      "ground_truth": {
+        "devices": [
+          {"id": "device_6", "action": "turn_on_bright", "priority": 1},
+          {"id": "device_8", "action": "turn_on_bright", "priority": 1},
+          {"id": "device_10", "action": "turn_on", "priority": 1}
+        ],
+        "scenario": "work_mode",
+        "room": "Study",
+        "intent_type": "ambiguous"
+      }
+    }
+  ]
+}
+

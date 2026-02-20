@@ -1,0 +1,2232 @@
+{
+  "catalog_metadata": {
+    "version": "1.0",
+    "description": "Smart Home Device Capabilities Catalog",
+    "standard": "Based on SmartThings, Matter, and industry standards",
+    "last_updated": "2025-11-20"
+  },
+  "devices": [
+    {
+      "device_id": "device_1",
+      "device_type": "Thermostat",
+      "manufacturer": "eWeLink",
+      "model": "Outlet Heater",
+      "location": "Bed Room",
+      "current_status": "off",
+      "capabilities": [
+        {
+          "capability_name": "ThermostatMode",
+          "description": "Control thermostat operating modes",
+          "commands": [
+            {
+              "command": "setThermostatMode",
+              "parameters": [
+                "mode"
+              ],
+              "values": [
+                "off",
+                "heat",
+                "cool",
+                "auto",
+                "emergency heat"
+              ]
+            },
+            {
+              "command": "off",
+              "parameters": []
+            },
+            {
+              "command": "heat",
+              "parameters": []
+            },
+            {
+              "command": "cool",
+              "parameters": []
+            },
+            {
+              "command": "auto",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "thermostatMode",
+              "type": "string",
+              "values": [
+                "off",
+                "heat",
+                "cool",
+                "auto",
+                "emergency heat"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "TemperatureMeasurement",
+          "description": "Measure ambient temperature",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "temperature",
+              "type": "number",
+              "unit": "°C or °F",
+              "range": "-20 to 50"
+            }
+          ]
+        },
+        {
+          "capability_name": "ThermostatHeatingSetpoint",
+          "description": "Set desired heating temperature",
+          "commands": [
+            {
+              "command": "setHeatingSetpoint",
+              "parameters": [
+                "temperature"
+              ],
+              "unit": "°C or °F"
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "heatingSetpoint",
+              "type": "number",
+              "unit": "°C or °F",
+              "range": "10 to 32"
+            }
+          ]
+        },
+        {
+          "capability_name": "ThermostatCoolingSetpoint",
+          "description": "Set desired cooling temperature",
+          "commands": [
+            {
+              "command": "setCoolingSetpoint",
+              "parameters": [
+                "temperature"
+              ],
+              "unit": "°C or °F"
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "coolingSetpoint",
+              "type": "number",
+              "unit": "°C or °F",
+              "range": "16 to 32"
+            }
+          ]
+        },
+        {
+          "capability_name": "Switch",
+          "description": "Basic on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi",
+        "Zigbee"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_2",
+      "device_type": "Switch",
+      "manufacturer": "eWeLink",
+      "model": "Outlet Mirror",
+      "location": "Bed Room",
+      "current_status": "on",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Basic on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "PowerMeter",
+          "description": "Monitor real-time power consumption",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "power",
+              "type": "number",
+              "unit": "W"
+            },
+            {
+              "attribute": "voltage",
+              "type": "number",
+              "unit": "V"
+            },
+            {
+              "attribute": "current",
+              "type": "number",
+              "unit": "A"
+            }
+          ]
+        },
+        {
+          "capability_name": "EnergyMeter",
+          "description": "Track cumulative energy usage",
+          "commands": [
+            {
+              "command": "resetEnergyMeter",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "energy",
+              "type": "number",
+              "unit": "kWh"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_3",
+      "device_type": "LeakSensor",
+      "manufacturer": "Generic",
+      "model": "Water Leak Sensor",
+      "location": "Laundry room",
+      "current_status": "dry",
+      "capabilities": [
+        {
+          "capability_name": "WaterSensor",
+          "description": "Detect water leaks and moisture",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "water",
+              "type": "string",
+              "values": [
+                "dry",
+                "wet"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "Battery",
+          "description": "Monitor battery level",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "battery",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "TamperAlert",
+          "description": "Detect if sensor has been tampered with",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "tamper",
+              "type": "string",
+              "values": [
+                "clear",
+                "detected"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "Alarm",
+          "description": "Sound audible alarm when leak detected",
+          "commands": [
+            {
+              "command": "siren",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            },
+            {
+              "command": "strobe",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "alarm",
+              "type": "string",
+              "values": [
+                "off",
+                "siren",
+                "strobe",
+                "both"
+              ]
+            },
+            {
+              "attribute": "volume",
+              "type": "number",
+              "unit": "dB",
+              "typical": "85-90"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee",
+        "WiFi"
+      ],
+      "power_source": "Battery (CR2450 or AAA)",
+      "battery_life": "2-3 years typical"
+    },
+    {
+      "device_id": "device_5",
+      "device_type": "SmartPlug",
+      "manufacturer": "Generic",
+      "model": "Wifi Smart Plug",
+      "location": "Evangeline Room",
+      "current_status": "on",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Basic on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "PowerMeter",
+          "description": "Monitor real-time power consumption",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "power",
+              "type": "number",
+              "unit": "W"
+            },
+            {
+              "attribute": "voltage",
+              "type": "number",
+              "unit": "V"
+            },
+            {
+              "attribute": "current",
+              "type": "number",
+              "unit": "A"
+            }
+          ]
+        },
+        {
+          "capability_name": "EnergyMeter",
+          "description": "Track cumulative energy usage",
+          "commands": [
+            {
+              "command": "resetEnergyMeter",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "energy",
+              "type": "number",
+              "unit": "kWh"
+            },
+            {
+              "attribute": "energyCost",
+              "type": "number",
+              "unit": "currency"
+            }
+          ]
+        },
+        {
+          "capability_name": "OverloadProtection",
+          "description": "Automatic shutoff when power exceeds threshold",
+          "commands": [
+            {
+              "command": "setOverloadThreshold",
+              "parameters": [
+                "threshold_watts"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "overloadThreshold",
+              "type": "number",
+              "unit": "W",
+              "typical": "1500-2000"
+            },
+            {
+              "attribute": "overloadStatus",
+              "type": "string",
+              "values": [
+                "normal",
+                "overload"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "Schedule",
+          "description": "Create automated on/off schedules",
+          "commands": [
+            {
+              "command": "setSchedule",
+              "parameters": [
+                "time",
+                "action",
+                "days"
+              ]
+            },
+            {
+              "command": "removeSchedule",
+              "parameters": [
+                "schedule_id"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "schedules",
+              "type": "array"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi 2.4GHz"
+      ],
+      "power_source": "AC Mains",
+      "max_load": "10A-16A (2200W-3680W)"
+    },
+    {
+      "device_id": "device_6",
+      "device_type": "Light",
+      "manufacturer": "Samsung",
+      "model": "Samsung Bulb",
+      "location": "Study",
+      "current_status": "disconnected",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Turn light on or off",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "SwitchLevel",
+          "description": "Control brightness level",
+          "commands": [
+            {
+              "command": "setLevel",
+              "parameters": [
+                "level",
+                "duration"
+              ],
+              "level_range": "0-100"
+            },
+            {
+              "command": "setBrightness",
+              "parameters": [
+                "brightness"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "level",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "ColorTemperature",
+          "description": "Adjust color temperature (warm to cool white)",
+          "commands": [
+            {
+              "command": "setColorTemperature",
+              "parameters": [
+                "temperature_kelvin"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "colorTemperature",
+              "type": "number",
+              "unit": "K",
+              "range": "2000 to 6500"
+            }
+          ]
+        },
+        {
+          "capability_name": "ColorControl",
+          "description": "Set RGB color for full color bulbs",
+          "commands": [
+            {
+              "command": "setColor",
+              "parameters": [
+                "hue",
+                "saturation"
+              ]
+            },
+            {
+              "command": "setHue",
+              "parameters": [
+                "hue"
+              ]
+            },
+            {
+              "command": "setSaturation",
+              "parameters": [
+                "saturation"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "hue",
+              "type": "number",
+              "range": "0 to 100"
+            },
+            {
+              "attribute": "saturation",
+              "type": "number",
+              "range": "0 to 100"
+            },
+            {
+              "attribute": "color",
+              "type": "string",
+              "values": "hex color code"
+            }
+          ]
+        },
+        {
+          "capability_name": "LightEffects",
+          "description": "Apply lighting effects and scenes",
+          "commands": [
+            {
+              "command": "setEffect",
+              "parameters": [
+                "effect_name"
+              ]
+            },
+            {
+              "command": "setLightScene",
+              "parameters": [
+                "scene_name"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "lightEffect",
+              "type": "string",
+              "values": [
+                "none",
+                "colorloop",
+                "pulse",
+                "breathe"
+              ]
+            },
+            {
+              "attribute": "availableEffects",
+              "type": "array"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee",
+        "WiFi"
+      ],
+      "power_source": "AC Mains",
+      "typical_power": "8-12W",
+      "lumens": "800-1100",
+      "lifespan": "25000 hours"
+    },
+    {
+      "device_id": "device_8",
+      "device_type": "Light",
+      "manufacturer": "Philips",
+      "model": "Philips Light",
+      "location": "Study",
+      "current_status": "disconnected",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Turn light on or off",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "SwitchLevel",
+          "description": "Control brightness level",
+          "commands": [
+            {
+              "command": "setLevel",
+              "parameters": [
+                "level",
+                "duration"
+              ],
+              "level_range": "0-100"
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "level",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "ColorTemperature",
+          "description": "Adjust color temperature",
+          "commands": [
+            {
+              "command": "setColorTemperature",
+              "parameters": [
+                "temperature_kelvin"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "colorTemperature",
+              "type": "number",
+              "unit": "K",
+              "range": "2200 to 6500"
+            }
+          ]
+        },
+        {
+          "capability_name": "ColorControl",
+          "description": "Full RGB color control",
+          "commands": [
+            {
+              "command": "setColor",
+              "parameters": [
+                "hue",
+                "saturation"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "hue",
+              "type": "number",
+              "range": "0 to 360"
+            },
+            {
+              "attribute": "saturation",
+              "type": "number",
+              "range": "0 to 100"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee (Hue Bridge)"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_10",
+      "device_type": "SmartMonitor",
+      "manufacturer": "Samsung",
+      "model": "43 Odyssey Neo G7",
+      "location": "Study",
+      "current_status": "off",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Power on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "MediaInputSource",
+          "description": "Select and switch between input sources",
+          "commands": [
+            {
+              "command": "setInputSource",
+              "parameters": [
+                "source_id"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "inputSource",
+              "type": "string",
+              "values": [
+                "HDMI1",
+                "HDMI2",
+                "HDMI3",
+                "DisplayPort",
+                "USB-C"
+              ]
+            },
+            {
+              "attribute": "supportedInputSources",
+              "type": "array"
+            }
+          ]
+        },
+        {
+          "capability_name": "AudioVolume",
+          "description": "Control built-in speaker volume",
+          "commands": [
+            {
+              "command": "volumeUp",
+              "parameters": []
+            },
+            {
+              "command": "volumeDown",
+              "parameters": []
+            },
+            {
+              "command": "setVolume",
+              "parameters": [
+                "volume"
+              ]
+            },
+            {
+              "command": "mute",
+              "parameters": []
+            },
+            {
+              "command": "unmute",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "volume",
+              "type": "number",
+              "range": "0 to 100"
+            },
+            {
+              "attribute": "mute",
+              "type": "string",
+              "values": [
+                "muted",
+                "unmuted"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "PictureMode",
+          "description": "Adjust display picture settings",
+          "commands": [
+            {
+              "command": "setPictureMode",
+              "parameters": [
+                "mode"
+              ]
+            },
+            {
+              "command": "setBrightness",
+              "parameters": [
+                "brightness"
+              ]
+            },
+            {
+              "command": "setContrast",
+              "parameters": [
+                "contrast"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "pictureMode",
+              "type": "string",
+              "values": [
+                "Standard",
+                "Dynamic",
+                "Gaming",
+                "Movie",
+                "Custom"
+              ]
+            },
+            {
+              "attribute": "brightness",
+              "type": "number",
+              "range": "0 to 100"
+            },
+            {
+              "attribute": "contrast",
+              "type": "number",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "WebOSControl",
+          "description": "Smart monitor OS features",
+          "commands": [
+            {
+              "command": "launchApp",
+              "parameters": [
+                "app_name"
+              ]
+            },
+            {
+              "command": "openBrowser",
+              "parameters": [
+                "url"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "installedApps",
+              "type": "array"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi",
+        "Ethernet",
+        "HDMI",
+        "DisplayPort",
+        "USB-C"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_11",
+      "device_type": "AirConditioner",
+      "manufacturer": "Generic",
+      "model": "AC",
+      "location": "Bed Room",
+      "current_status": "off",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Power on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "AirConditionerMode",
+          "description": "Set AC operating mode",
+          "commands": [
+            {
+              "command": "setAirConditionerMode",
+              "parameters": [
+                "mode"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "airConditionerMode",
+              "type": "string",
+              "values": [
+                "cool",
+                "heat",
+                "dry",
+                "fan",
+                "auto"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "TemperatureMeasurement",
+          "description": "Monitor room temperature",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "temperature",
+              "type": "number",
+              "unit": "°C or °F"
+            }
+          ]
+        },
+        {
+          "capability_name": "ThermostatCoolingSetpoint",
+          "description": "Set target cooling temperature",
+          "commands": [
+            {
+              "command": "setCoolingSetpoint",
+              "parameters": [
+                "temperature"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "coolingSetpoint",
+              "type": "number",
+              "unit": "°C",
+              "range": "16 to 30"
+            }
+          ]
+        },
+        {
+          "capability_name": "FanSpeed",
+          "description": "Control fan speed",
+          "commands": [
+            {
+              "command": "setFanSpeed",
+              "parameters": [
+                "speed"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "fanSpeed",
+              "type": "string",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "auto"
+              ]
+            },
+            {
+              "attribute": "fanSpeedPercent",
+              "type": "number",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "AirFlowDirection",
+          "description": "Control airflow direction (swing)",
+          "commands": [
+            {
+              "command": "setAirFlowDirection",
+              "parameters": [
+                "direction"
+              ]
+            },
+            {
+              "command": "setSwing",
+              "parameters": [
+                "swing_mode"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "airFlowDirection",
+              "type": "string",
+              "values": [
+                "horizontal",
+                "vertical",
+                "fixed"
+              ]
+            },
+            {
+              "attribute": "swingMode",
+              "type": "string",
+              "values": [
+                "on",
+                "off",
+                "vertical",
+                "horizontal",
+                "both"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "EnergyMeter",
+          "description": "Monitor energy consumption",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "energy",
+              "type": "number",
+              "unit": "kWh"
+            },
+            {
+              "attribute": "power",
+              "type": "number",
+              "unit": "W"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi",
+        "IR Remote"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_14",
+      "device_type": "MotionSensor",
+      "manufacturer": "Generic",
+      "model": "Motion Sensor",
+      "location": "Study",
+      "current_status": "active",
+      "capabilities": [
+        {
+          "capability_name": "MotionSensor",
+          "description": "Detect motion/movement",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "motion",
+              "type": "string",
+              "values": [
+                "active",
+                "inactive"
+              ]
+            },
+            {
+              "attribute": "lastMotionTime",
+              "type": "timestamp"
+            }
+          ]
+        },
+        {
+          "capability_name": "IlluminanceMeasurement",
+          "description": "Measure ambient light level",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "illuminance",
+              "type": "number",
+              "unit": "lux",
+              "range": "0 to 1000"
+            }
+          ]
+        },
+        {
+          "capability_name": "Battery",
+          "description": "Monitor battery level",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "battery",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "TamperAlert",
+          "description": "Detect tampering",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "tamper",
+              "type": "string",
+              "values": [
+                "clear",
+                "detected"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "MotionSensitivity",
+          "description": "Adjust detection sensitivity",
+          "commands": [
+            {
+              "command": "setSensitivity",
+              "parameters": [
+                "level"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "sensitivity",
+              "type": "string",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            {
+              "attribute": "detectionRange",
+              "type": "number",
+              "unit": "meters",
+              "typical": "7"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee",
+        "WiFi",
+        "Bluetooth LE"
+      ],
+      "power_source": "Battery (CR2450 or AAA)",
+      "battery_life": "2-3 years",
+      "detection_angle": "110°",
+      "detection_range": "7m"
+    },
+    {
+      "device_id": "device_15",
+      "device_type": "SmartLock",
+      "manufacturer": "Generic",
+      "model": "Door Lock",
+      "location": "Entrance",
+      "current_status": "disconnected",
+      "capabilities": [
+        {
+          "capability_name": "Lock",
+          "description": "Lock and unlock control",
+          "commands": [
+            {
+              "command": "lock",
+              "parameters": []
+            },
+            {
+              "command": "unlock",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "lock",
+              "type": "string",
+              "values": [
+                "locked",
+                "unlocked",
+                "unknown",
+                "unlocked with timeout"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "LockCodes",
+          "description": "Manage PIN codes and user access",
+          "commands": [
+            {
+              "command": "setCode",
+              "parameters": [
+                "code_position",
+                "pin_code",
+                "user_name"
+              ]
+            },
+            {
+              "command": "deleteCode",
+              "parameters": [
+                "code_position"
+              ]
+            },
+            {
+              "command": "requestCode",
+              "parameters": [
+                "code_position"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "codeLength",
+              "type": "number",
+              "typical": "4-8"
+            },
+            {
+              "attribute": "maxCodes",
+              "type": "number",
+              "typical": "30-100"
+            },
+            {
+              "attribute": "lockCodes",
+              "type": "object"
+            }
+          ]
+        },
+        {
+          "capability_name": "Battery",
+          "description": "Monitor battery status",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "battery",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "TamperAlert",
+          "description": "Detect forced entry attempts",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "tamper",
+              "type": "string",
+              "values": [
+                "clear",
+                "detected"
+              ]
+            },
+            {
+              "attribute": "alarmState",
+              "type": "string",
+              "values": [
+                "armed",
+                "disarmed"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "ContactSensor",
+          "description": "Detect door open/closed status",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "contact",
+              "type": "string",
+              "values": [
+                "open",
+                "closed"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "LockHistory",
+          "description": "Track lock/unlock events",
+          "commands": [
+            {
+              "command": "getHistory",
+              "parameters": [
+                "start_time",
+                "end_time"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "lastCodeName",
+              "type": "string"
+            },
+            {
+              "attribute": "lockHistory",
+              "type": "array"
+            },
+            {
+              "attribute": "lastActivity",
+              "type": "timestamp"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee",
+        "Z-Wave",
+        "WiFi",
+        "Bluetooth"
+      ],
+      "power_source": "Battery (AA)",
+      "battery_life": "6-12 months (10000 operations)",
+      "unlock_methods": [
+        "PIN Code",
+        "RFID Card",
+        "Fingerprint",
+        "Mobile App",
+        "Mechanical Key"
+      ]
+    },
+    {
+      "device_id": "device_17",
+      "device_type": "MultiFunctionalSensor",
+      "manufacturer": "Samsung SmartThings",
+      "model": "Multipurpose Sensor",
+      "location": "Garage",
+      "current_status": "active",
+      "capabilities": [
+        {
+          "capability_name": "ContactSensor",
+          "description": "Detect open/closed status",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "contact",
+              "type": "string",
+              "values": [
+                "open",
+                "closed"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "AccelerationSensor",
+          "description": "Detect vibration and movement",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "acceleration",
+              "type": "string",
+              "values": [
+                "active",
+                "inactive"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "ThreeAxis",
+          "description": "Measure orientation in 3D space",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "threeAxis",
+              "type": "vector",
+              "format": "x, y, z coordinates"
+            }
+          ]
+        },
+        {
+          "capability_name": "TemperatureMeasurement",
+          "description": "Monitor temperature",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "temperature",
+              "type": "number",
+              "unit": "°C or °F"
+            }
+          ]
+        },
+        {
+          "capability_name": "Battery",
+          "description": "Monitor battery level",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "battery",
+              "type": "number",
+              "unit": "%",
+              "range": "0 to 100"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Zigbee"
+      ],
+      "power_source": "Battery (CR2450)",
+      "battery_life": "12-18 months"
+    },
+    {
+      "device_id": "device_21",
+      "device_type": "Television",
+      "manufacturer": "Samsung",
+      "model": "Samsung S95BA 55 TV",
+      "location": "Family room",
+      "current_status": "disconnected",
+      "capabilities": [
+        {
+          "capability_name": "Switch",
+          "description": "Power on/off control",
+          "commands": [
+            {
+              "command": "on",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "switch",
+              "type": "string",
+              "values": [
+                "on",
+                "off"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "MediaInputSource",
+          "description": "Switch between input sources",
+          "commands": [
+            {
+              "command": "setInputSource",
+              "parameters": [
+                "source"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "inputSource",
+              "type": "string",
+              "values": [
+                "HDMI1",
+                "HDMI2",
+                "HDMI3",
+                "HDMI4",
+                "USB",
+                "AV",
+                "Component",
+                "TV"
+              ]
+            },
+            {
+              "attribute": "supportedInputSources",
+              "type": "array"
+            }
+          ]
+        },
+        {
+          "capability_name": "AudioVolume",
+          "description": "Control TV volume",
+          "commands": [
+            {
+              "command": "volumeUp",
+              "parameters": []
+            },
+            {
+              "command": "volumeDown",
+              "parameters": []
+            },
+            {
+              "command": "setVolume",
+              "parameters": [
+                "volume"
+              ]
+            },
+            {
+              "command": "mute",
+              "parameters": []
+            },
+            {
+              "command": "unmute",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "volume",
+              "type": "number",
+              "range": "0 to 100"
+            },
+            {
+              "attribute": "mute",
+              "type": "string",
+              "values": [
+                "muted",
+                "unmuted"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "MediaPlayback",
+          "description": "Control media playback",
+          "commands": [
+            {
+              "command": "play",
+              "parameters": []
+            },
+            {
+              "command": "pause",
+              "parameters": []
+            },
+            {
+              "command": "stop",
+              "parameters": []
+            },
+            {
+              "command": "fastForward",
+              "parameters": []
+            },
+            {
+              "command": "rewind",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "playbackStatus",
+              "type": "string",
+              "values": [
+                "playing",
+                "paused",
+                "stopped"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "TVChannel",
+          "description": "Change TV channels",
+          "commands": [
+            {
+              "command": "channelUp",
+              "parameters": []
+            },
+            {
+              "command": "channelDown",
+              "parameters": []
+            },
+            {
+              "command": "setChannel",
+              "parameters": [
+                "channel_number"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "tvChannel",
+              "type": "string"
+            },
+            {
+              "attribute": "tvChannelName",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "capability_name": "PictureMode",
+          "description": "Adjust picture settings",
+          "commands": [
+            {
+              "command": "setPictureMode",
+              "parameters": [
+                "mode"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "pictureMode",
+              "type": "string",
+              "values": [
+                "Standard",
+                "Dynamic",
+                "Movie",
+                "Natural",
+                "Filmmaker Mode"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "SamsungTV",
+          "description": "Samsung-specific TV features",
+          "commands": [
+            {
+              "command": "launchApp",
+              "parameters": [
+                "app_name"
+              ]
+            },
+            {
+              "command": "openBrowser",
+              "parameters": [
+                "url"
+              ]
+            },
+            {
+              "command": "sendKey",
+              "parameters": [
+                "key_code"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "smartHubIntegration",
+              "type": "boolean"
+            },
+            {
+              "attribute": "installedApps",
+              "type": "array"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi",
+        "Ethernet",
+        "HDMI",
+        "Bluetooth"
+      ],
+      "power_source": "AC Mains",
+      "smart_features": [
+        "SmartThings Hub Built-in",
+        "Voice Control",
+        "Screen Mirroring",
+        "Bixby",
+        "Alexa",
+        "Google Assistant"
+      ]
+    },
+    {
+      "device_id": "device_27",
+      "device_type": "WiFiRouter",
+      "manufacturer": "Samsung",
+      "model": "SmartThings WiFi",
+      "location": "Living room",
+      "current_status": "online",
+      "capabilities": [
+        {
+          "capability_name": "NetworkStatus",
+          "description": "Monitor network connectivity status",
+          "commands": [
+            {
+              "command": "reboot",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "networkStatus",
+              "type": "string",
+              "values": [
+                "online",
+                "offline",
+                "connecting"
+              ]
+            },
+            {
+              "attribute": "uptime",
+              "type": "number",
+              "unit": "seconds"
+            },
+            {
+              "attribute": "connectionType",
+              "type": "string",
+              "values": [
+                "wired",
+                "wireless"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "WiFiNetworkControl",
+          "description": "Control WiFi network settings",
+          "commands": [
+            {
+              "command": "enableWiFi",
+              "parameters": []
+            },
+            {
+              "command": "disableWiFi",
+              "parameters": []
+            },
+            {
+              "command": "setSSID",
+              "parameters": [
+                "ssid",
+                "band"
+              ]
+            },
+            {
+              "command": "setPassword",
+              "parameters": [
+                "password"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "ssid",
+              "type": "string"
+            },
+            {
+              "attribute": "wifiEnabled",
+              "type": "boolean"
+            },
+            {
+              "attribute": "bands",
+              "type": "array",
+              "values": [
+                "2.4GHz",
+                "5GHz"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "ConnectedDevices",
+          "description": "Monitor connected devices",
+          "commands": [
+            {
+              "command": "getConnectedDevices",
+              "parameters": []
+            },
+            {
+              "command": "blockDevice",
+              "parameters": [
+                "mac_address"
+              ]
+            },
+            {
+              "command": "unblockDevice",
+              "parameters": [
+                "mac_address"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "connectedDeviceCount",
+              "type": "number"
+            },
+            {
+              "attribute": "connectedDevices",
+              "type": "array"
+            },
+            {
+              "attribute": "blockedDevices",
+              "type": "array"
+            }
+          ]
+        },
+        {
+          "capability_name": "BandwidthMonitor",
+          "description": "Monitor bandwidth usage",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "uploadSpeed",
+              "type": "number",
+              "unit": "Mbps"
+            },
+            {
+              "attribute": "downloadSpeed",
+              "type": "number",
+              "unit": "Mbps"
+            },
+            {
+              "attribute": "totalDataUsage",
+              "type": "number",
+              "unit": "GB"
+            }
+          ]
+        },
+        {
+          "capability_name": "SignalStrength",
+          "description": "Monitor WiFi signal quality",
+          "commands": [],
+          "attributes": [
+            {
+              "attribute": "signalStrength",
+              "type": "number",
+              "unit": "dBm"
+            },
+            {
+              "attribute": "signalQuality",
+              "type": "string",
+              "values": [
+                "excellent",
+                "good",
+                "fair",
+                "poor"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "SmartThingsHub",
+          "description": "Built-in SmartThings hub functionality",
+          "commands": [
+            {
+              "command": "enableHub",
+              "parameters": []
+            },
+            {
+              "command": "disableHub",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "hubStatus",
+              "type": "string",
+              "values": [
+                "active",
+                "inactive"
+              ]
+            },
+            {
+              "attribute": "connectedSmartDevices",
+              "type": "number"
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "Ethernet WAN",
+        "WiFi 2.4GHz",
+        "WiFi 5GHz",
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "power_source": "AC Mains"
+    },
+    {
+      "device_id": "device_34",
+      "device_type": "Camera",
+      "manufacturer": "Generic",
+      "model": "Security Camera",
+      "location": "Living room",
+      "current_status": "on",
+      "capabilities": [
+        {
+          "capability_name": "VideoStream",
+          "description": "Live video streaming",
+          "commands": [
+            {
+              "command": "startStream",
+              "parameters": []
+            },
+            {
+              "command": "stopStream",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "streamStatus",
+              "type": "string",
+              "values": [
+                "streaming",
+                "stopped"
+              ]
+            },
+            {
+              "attribute": "streamURL",
+              "type": "string"
+            },
+            {
+              "attribute": "resolution",
+              "type": "string",
+              "values": [
+                "1080p",
+                "2K",
+                "4K"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "VideoCapture",
+          "description": "Record video clips",
+          "commands": [
+            {
+              "command": "startRecording",
+              "parameters": []
+            },
+            {
+              "command": "stopRecording",
+              "parameters": []
+            },
+            {
+              "command": "captureSnapshot",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "recordingStatus",
+              "type": "string",
+              "values": [
+                "recording",
+                "stopped"
+              ]
+            },
+            {
+              "attribute": "storageType",
+              "type": "string",
+              "values": [
+                "local",
+                "cloud",
+                "SD card"
+              ]
+            }
+          ]
+        },
+        {
+          "capability_name": "MotionDetection",
+          "description": "Detect motion in video feed",
+          "commands": [
+            {
+              "command": "enableMotionDetection",
+              "parameters": []
+            },
+            {
+              "command": "disableMotionDetection",
+              "parameters": []
+            },
+            {
+              "command": "setDetectionZone",
+              "parameters": [
+                "zone_coordinates"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "motionDetection",
+              "type": "string",
+              "values": [
+                "detected",
+                "clear"
+              ]
+            },
+            {
+              "attribute": "detectionSensitivity",
+              "type": "string",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            {
+              "attribute": "lastMotionTime",
+              "type": "timestamp"
+            }
+          ]
+        },
+        {
+          "capability_name": "AudioStream",
+          "description": "Two-way audio communication",
+          "commands": [
+            {
+              "command": "startAudio",
+              "parameters": []
+            },
+            {
+              "command": "stopAudio",
+              "parameters": []
+            },
+            {
+              "command": "setVolume",
+              "parameters": [
+                "volume"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "audioStatus",
+              "type": "string",
+              "values": [
+                "enabled",
+                "disabled"
+              ]
+            },
+            {
+              "attribute": "volume",
+              "type": "number",
+              "range": "0 to 100"
+            }
+          ]
+        },
+        {
+          "capability_name": "PanTiltZoom",
+          "description": "Control camera orientation and zoom",
+          "commands": [
+            {
+              "command": "pan",
+              "parameters": [
+                "direction",
+                "degrees"
+              ]
+            },
+            {
+              "command": "tilt",
+              "parameters": [
+                "direction",
+                "degrees"
+              ]
+            },
+            {
+              "command": "zoom",
+              "parameters": [
+                "level"
+              ]
+            },
+            {
+              "command": "setPreset",
+              "parameters": [
+                "preset_number",
+                "position"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "panAngle",
+              "type": "number",
+              "unit": "degrees",
+              "range": "0 to 360"
+            },
+            {
+              "attribute": "tiltAngle",
+              "type": "number",
+              "unit": "degrees",
+              "range": "0 to 114"
+            },
+            {
+              "attribute": "zoomLevel",
+              "type": "number",
+              "range": "1x to 10x"
+            }
+          ]
+        },
+        {
+          "capability_name": "NightVision",
+          "description": "Infrared night vision",
+          "commands": [
+            {
+              "command": "setNightVisionMode",
+              "parameters": [
+                "mode"
+              ]
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "nightVisionMode",
+              "type": "string",
+              "values": [
+                "auto",
+                "on",
+                "off"
+              ]
+            },
+            {
+              "attribute": "irDistance",
+              "type": "number",
+              "unit": "meters",
+              "typical": "10-30"
+            }
+          ]
+        },
+        {
+          "capability_name": "SmartDetection",
+          "description": "AI-powered detection features",
+          "commands": [
+            {
+              "command": "enablePersonDetection",
+              "parameters": []
+            },
+            {
+              "command": "enableVehicleDetection",
+              "parameters": []
+            },
+            {
+              "command": "enablePetDetection",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "personDetected",
+              "type": "boolean"
+            },
+            {
+              "attribute": "vehicleDetected",
+              "type": "boolean"
+            },
+            {
+              "attribute": "petDetected",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "capability_name": "Alarm",
+          "description": "Built-in siren and light alarm",
+          "commands": [
+            {
+              "command": "siren",
+              "parameters": []
+            },
+            {
+              "command": "strobe",
+              "parameters": []
+            },
+            {
+              "command": "both",
+              "parameters": []
+            },
+            {
+              "command": "off",
+              "parameters": []
+            }
+          ],
+          "attributes": [
+            {
+              "attribute": "alarm",
+              "type": "string",
+              "values": [
+                "off",
+                "siren",
+                "strobe",
+                "both"
+              ]
+            }
+          ]
+        }
+      ],
+      "connectivity": [
+        "WiFi 2.4GHz",
+        "WiFi 5GHz",
+        "Ethernet"
+      ],
+      "power_source": "AC Mains or Battery",
+      "video_resolution": "1080p Full HD",
+      "field_of_view": "110-130°"
+    }
+  ]
+}

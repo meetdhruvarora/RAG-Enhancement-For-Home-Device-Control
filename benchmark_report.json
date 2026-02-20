@@ -1,0 +1,1489 @@
+{
+  "metadata": {
+    "total_commands": 38,
+    "successful": 38,
+    "failed": 0,
+    "llm_enabled": true,
+    "llm_model": "qwen2.5:3b (Ollama)",
+    "embedding_model": "all-MiniLM-L6-v2 (384-dim)"
+  },
+  "overall_metrics": {
+    "exact_match": 1.0,
+    "recall@1": 0.47641700404858295,
+    "precision@1": 0.8421052631578947,
+    "f1@1": 0.5610275689223057,
+    "recall@3": 0.7419703103913631,
+    "precision@3": 0.5614035087719299,
+    "f1@3": 0.5833959899749374,
+    "recall@5": 0.7590755735492578,
+    "precision@5": 0.35263157894736846,
+    "f1@5": 0.4424185463659147,
+    "recall@10": 0.8038124156545209,
+    "precision@10": 0.18684210526315792,
+    "f1@10": 0.2847440507623574,
+    "mrr": 0.8552631578947368,
+    "coverage": 0.8038124156545209,
+    "hit_rate": 0.9210526315789473,
+    "latency": 44.83340416456524,
+    "num_retrieved": 3.973684210526316,
+    "num_expected": 2.8421052631578947
+  },
+  "category_metrics": {
+    "explicit_single": {
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "precision@3": 0.33333333333333337,
+      "precision@5": 0.2,
+      "num_retrieved": 1.7,
+      "latency": 37.66522212028504,
+      "hit_rate": 1.0,
+      "f1@1": 1.0,
+      "f1@5": 0.33333333333333337,
+      "coverage": 1.0,
+      "recall@3": 1.0,
+      "f1@10": 0.18181818181818182,
+      "f1@3": 0.5,
+      "exact_match": 1.0,
+      "precision@1": 1.0,
+      "mrr": 1.0,
+      "precision@10": 0.1,
+      "recall@1": 1.0,
+      "num_expected": 1.0
+    },
+    "explicit_multi": {
+      "precision@5": 0.5,
+      "f1@10": 0.39331501831501836,
+      "num_retrieved": 3.5,
+      "f1@3": 0.8821428571428571,
+      "recall@5": 0.96875,
+      "mrr": 1.0,
+      "hit_rate": 1.0,
+      "latency": 43.18130004405975,
+      "precision@10": 0.25,
+      "num_expected": 2.625,
+      "f1@1": 0.5708333333333333,
+      "f1@5": 0.6502976190476191,
+      "recall@10": 0.96875,
+      "coverage": 0.96875,
+      "precision@3": 0.8333333333333333,
+      "recall@3": 0.96875,
+      "recall@1": 0.40625,
+      "precision@1": 1.0
+    },
+    "implicit": {
+      "recall@5": 0.5230769230769231,
+      "recall@10": 0.6730769230769231,
+      "precision@3": 0.4666666666666666,
+      "precision@5": 0.27999999999999997,
+      "num_retrieved": 5.9,
+      "latency": 45.931046628952025,
+      "hit_rate": 0.8,
+      "f1@1": 0.3476190476190476,
+      "f1@5": 0.33095238095238094,
+      "coverage": 0.6730769230769231,
+      "recall@3": 0.5230769230769231,
+      "f1@10": 0.2532431336779163,
+      "f1@3": 0.44749999999999995,
+      "exact_match": 1.0,
+      "precision@1": 0.6,
+      "mrr": 0.6333333333333334,
+      "precision@10": 0.16999999999999998,
+      "recall@1": 0.2743589743589744,
+      "num_expected": 3.2
+    },
+    "ambiguous": {
+      "precision@5": 0.4600000000000001,
+      "f1@10": 0.33231406274884534,
+      "num_retrieved": 4.7,
+      "f1@3": 0.5636904761904762,
+      "recall@5": 0.5864102564102565,
+      "mrr": 0.8166666666666668,
+      "hit_rate": 0.9,
+      "latency": 52.22562704086304,
+      "precision@10": 0.24000000000000005,
+      "num_expected": 4.5,
+      "f1@1": 0.3276190476190476,
+      "f1@5": 0.4966666666666667,
+      "recall@10": 0.6064102564102565,
+      "coverage": 0.6064102564102565,
+      "precision@3": 0.6666666666666667,
+      "recall@3": 0.5214102564102564,
+      "recall@1": 0.21102564102564103,
+      "precision@1": 0.8
+    }
+  },
+  "detailed_results": [
+    {
+      "command": "Turn off the AC in the living room",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_35"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 52.11921525001526,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on the TV in the family room",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_21"
+      ],
+      "retrieved_ids": [
+        "device_21"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 30.483991384506226,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Switch off the heater in the bedroom",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_1"
+      ],
+      "retrieved_ids": [
+        "device_1"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 31.497222900390625,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on the camera",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_34"
+      ],
+      "retrieved_ids": [
+        "device_34",
+        "device_22",
+        "device_25",
+        "device_28",
+        "device_14"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 46.60115933418274,
+        "num_retrieved": 5,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Lock the door",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_15"
+      ],
+      "retrieved_ids": [
+        "device_15"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 28.741131067276,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off the Philips Light in the bedroom",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_29"
+      ],
+      "retrieved_ids": [
+        "device_29"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 29.3965003490448,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on the smart monitor in the study",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_10"
+      ],
+      "retrieved_ids": [
+        "device_10",
+        "device_13",
+        "device_7"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 46.32893347740173,
+        "num_retrieved": 3,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off the motion sensor in the study",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_14"
+      ],
+      "retrieved_ids": [
+        "device_14",
+        "device_13"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 49.17563509941101,
+        "num_retrieved": 2,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on the thermostat in the hallway",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_16"
+      ],
+      "retrieved_ids": [
+        "device_16"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 30.454084396362305,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off the switch in the bedroom",
+      "category": "explicit_single",
+      "ground_truth_ids": [
+        "device_2"
+      ],
+      "retrieved_ids": [
+        "device_2"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 31.854347944259644,
+        "num_retrieved": 1,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all TVs in the house",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_21",
+        "device_28",
+        "device_32"
+      ],
+      "retrieved_ids": [
+        "device_28",
+        "device_21",
+        "device_32",
+        "device_34",
+        "device_19"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 46.67563533782959,
+        "num_retrieved": 5,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on all lights in the study",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8"
+      ],
+      "retrieved_ids": [
+        "device_8",
+        "device_6"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 30.01167321205139,
+        "num_retrieved": 2,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all smart plugs in the living room",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_30",
+        "device_31"
+      ],
+      "retrieved_ids": [
+        "device_31",
+        "device_30"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 30.229119062423706,
+        "num_retrieved": 2,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all devices in the bedroom",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_1",
+        "device_2",
+        "device_11",
+        "device_29"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_1",
+        "device_11",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.25,
+        "precision@1": 1.0,
+        "f1@1": 0.4,
+        "recall@3": 0.75,
+        "precision@3": 1.0,
+        "f1@3": 0.8571428571428571,
+        "recall@5": 0.75,
+        "precision@5": 0.6,
+        "f1@5": 0.6666666666666665,
+        "recall@10": 0.75,
+        "precision@10": 0.3,
+        "f1@10": 0.4285714285714285,
+        "mrr": 1.0,
+        "coverage": 0.75,
+        "hit_rate": 1.0,
+        "latency": 48.089645862579346,
+        "num_retrieved": 4,
+        "num_expected": 4
+      },
+      "success": true
+    },
+    {
+      "command": "Turn on all smart plugs in the family room",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_19",
+        "device_20",
+        "device_23"
+      ],
+      "retrieved_ids": [
+        "device_19",
+        "device_20",
+        "device_23"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 43.16063165664673,
+        "num_retrieved": 3,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all air conditioners in the house",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_11",
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_35",
+        "device_11"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 38.323077917099,
+        "num_retrieved": 2,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all thermostats",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_1",
+        "device_16"
+      ],
+      "retrieved_ids": [
+        "device_16",
+        "device_1",
+        "device_11",
+        "device_35",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 56.938807249069214,
+        "num_retrieved": 5,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Turn off all motion sensors",
+      "category": "explicit_multi",
+      "ground_truth_ids": [
+        "device_14",
+        "device_22",
+        "device_25"
+      ],
+      "retrieved_ids": [
+        "device_22",
+        "device_25",
+        "device_14",
+        "device_17",
+        "device_16"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 52.02181005477905,
+        "num_retrieved": 5,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "I feel hot, cool me down",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_11",
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_35",
+        "device_11"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 30.78862452507019,
+        "num_retrieved": 2,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Check for water leaks",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_3",
+        "device_18"
+      ],
+      "retrieved_ids": [
+        "device_22",
+        "device_25",
+        "device_14",
+        "device_17",
+        "device_16"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "f1@10": 0.0,
+        "mrr": 0.0,
+        "coverage": 0.0,
+        "hit_rate": 0.0,
+        "latency": 45.94175601005554,
+        "num_retrieved": 5,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "I need more light",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8",
+        "device_29"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 44.87807536125183,
+        "num_retrieved": 5,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Make it warmer",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_1",
+        "device_16"
+      ],
+      "retrieved_ids": [
+        "device_16",
+        "device_1",
+        "device_11",
+        "device_35",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.5,
+        "precision@1": 1.0,
+        "f1@1": 0.6666666666666666,
+        "recall@3": 1.0,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.8,
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "f1@5": 0.5714285714285715,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 46.06300449371338,
+        "num_retrieved": 5,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "I want to watch something",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_21",
+        "device_28",
+        "device_32"
+      ],
+      "retrieved_ids": [
+        "device_28",
+        "device_21",
+        "device_32",
+        "device_34",
+        "device_19"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 47.5452880859375,
+        "num_retrieved": 5,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Check if anyone is in the study",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_14"
+      ],
+      "retrieved_ids": [
+        "device_14",
+        "device_13"
+      ],
+      "metrics": {
+        "exact_match": 1.0,
+        "recall@1": 1.0,
+        "precision@1": 1.0,
+        "f1@1": 1.0,
+        "recall@3": 1.0,
+        "precision@3": 0.3333333333333333,
+        "f1@3": 0.5,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 1.0,
+        "precision@10": 0.1,
+        "f1@10": 0.18181818181818182,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 44.030070781707764,
+        "num_retrieved": 2,
+        "num_expected": 1
+      },
+      "success": true
+    },
+    {
+      "command": "Secure the house",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_15",
+        "device_34"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2",
+        "device_15",
+        "device_19",
+        "device_20",
+        "device_23",
+        "device_31"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 0.5,
+        "precision@10": 0.1,
+        "f1@10": 0.16666666666666669,
+        "mrr": 0.16666666666666666,
+        "coverage": 0.5,
+        "hit_rate": 1.0,
+        "latency": 48.34231638908386,
+        "num_retrieved": 10,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Save energy in the house",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8",
+        "device_29",
+        "device_21",
+        "device_28",
+        "device_32",
+        "device_19",
+        "device_20",
+        "device_23",
+        "device_30",
+        "device_31",
+        "device_11",
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2"
+      ],
+      "metrics": {
+        "recall@1": 0.07692307692307693,
+        "precision@1": 1.0,
+        "f1@1": 0.14285714285714288,
+        "recall@3": 0.23076923076923078,
+        "precision@3": 1.0,
+        "f1@3": 0.375,
+        "recall@5": 0.23076923076923078,
+        "precision@5": 0.6,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 0.23076923076923078,
+        "precision@10": 0.3,
+        "f1@10": 0.2608695652173913,
+        "mrr": 1.0,
+        "coverage": 0.23076923076923078,
+        "hit_rate": 1.0,
+        "latency": 47.07288932800293,
+        "num_retrieved": 5,
+        "num_expected": 13
+      },
+      "success": true
+    },
+    {
+      "command": "Check for water damage risks",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_3",
+        "device_18"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2",
+        "device_16",
+        "device_1",
+        "device_11",
+        "device_35",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "f1@10": 0.0,
+        "mrr": 0.0,
+        "coverage": 0.0,
+        "hit_rate": 0.0,
+        "latency": 52.33389854431152,
+        "num_retrieved": 10,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "I'm too cold",
+      "category": "implicit",
+      "ground_truth_ids": [
+        "device_1",
+        "device_16"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2",
+        "device_16",
+        "device_1",
+        "device_11",
+        "device_35",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 1.0,
+        "precision@10": 0.2,
+        "f1@10": 0.33333333333333337,
+        "mrr": 0.16666666666666666,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 52.31454277038574,
+        "num_retrieved": 10,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Prepare the bedroom for sleep",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_29",
+        "device_11",
+        "device_1"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_11",
+        "device_1"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 48.780600786209106,
+        "num_retrieved": 3,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Set up movie night in the living room",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_28",
+        "device_32",
+        "device_35",
+        "device_30",
+        "device_31"
+      ],
+      "retrieved_ids": [
+        "device_32",
+        "device_28",
+        "device_34",
+        "device_31",
+        "device_30"
+      ],
+      "metrics": {
+        "recall@1": 0.2,
+        "precision@1": 1.0,
+        "f1@1": 0.33333333333333337,
+        "recall@3": 0.4,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.5,
+        "recall@5": 0.8,
+        "precision@5": 0.8,
+        "f1@5": 0.8000000000000002,
+        "recall@10": 0.8,
+        "precision@10": 0.4,
+        "f1@10": 0.5333333333333333,
+        "mrr": 1.0,
+        "coverage": 0.8,
+        "hit_rate": 1.0,
+        "latency": 49.314324378967285,
+        "num_retrieved": 5,
+        "num_expected": 5
+      },
+      "success": true
+    },
+    {
+      "command": "I'm going to work in the study",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8",
+        "device_10"
+      ],
+      "retrieved_ids": [
+        "device_8",
+        "device_6",
+        "device_13"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 0.6666666666666666,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.6666666666666666,
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "f1@5": 0.5,
+        "recall@10": 0.6666666666666666,
+        "precision@10": 0.2,
+        "f1@10": 0.30769230769230765,
+        "mrr": 1.0,
+        "coverage": 0.6666666666666666,
+        "hit_rate": 1.0,
+        "latency": 53.32060360908508,
+        "num_retrieved": 3,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "I'm leaving the house",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8",
+        "device_29",
+        "device_21",
+        "device_28",
+        "device_32",
+        "device_19",
+        "device_20",
+        "device_23",
+        "device_30",
+        "device_31",
+        "device_11",
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2"
+      ],
+      "metrics": {
+        "recall@1": 0.07692307692307693,
+        "precision@1": 1.0,
+        "f1@1": 0.14285714285714288,
+        "recall@3": 0.23076923076923078,
+        "precision@3": 1.0,
+        "f1@3": 0.375,
+        "recall@5": 0.23076923076923078,
+        "precision@5": 0.6,
+        "f1@5": 0.33333333333333337,
+        "recall@10": 0.23076923076923078,
+        "precision@10": 0.3,
+        "f1@10": 0.2608695652173913,
+        "mrr": 1.0,
+        "coverage": 0.23076923076923078,
+        "hit_rate": 1.0,
+        "latency": 56.101550579071045,
+        "num_retrieved": 5,
+        "num_expected": 13
+      },
+      "success": true
+    },
+    {
+      "command": "It's too warm in here",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_11",
+        "device_35",
+        "device_1",
+        "device_16"
+      ],
+      "retrieved_ids": [
+        "device_1",
+        "device_16"
+      ],
+      "metrics": {
+        "recall@1": 0.25,
+        "precision@1": 1.0,
+        "f1@1": 0.4,
+        "recall@3": 0.5,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.5714285714285715,
+        "recall@5": 0.5,
+        "precision@5": 0.4,
+        "f1@5": 0.4444444444444445,
+        "recall@10": 0.5,
+        "precision@10": 0.2,
+        "f1@10": 0.28571428571428575,
+        "mrr": 1.0,
+        "coverage": 0.5,
+        "hit_rate": 1.0,
+        "latency": 41.97619104385376,
+        "num_retrieved": 2,
+        "num_expected": 4
+      },
+      "success": true
+    },
+    {
+      "command": "It's freezing cold",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_1",
+        "device_16",
+        "device_11",
+        "device_35"
+      ],
+      "retrieved_ids": [
+        "device_16",
+        "device_1",
+        "device_11",
+        "device_35",
+        "device_29"
+      ],
+      "metrics": {
+        "recall@1": 0.25,
+        "precision@1": 1.0,
+        "f1@1": 0.4,
+        "recall@3": 0.75,
+        "precision@3": 1.0,
+        "f1@3": 0.8571428571428571,
+        "recall@5": 1.0,
+        "precision@5": 0.8,
+        "f1@5": 0.888888888888889,
+        "recall@10": 1.0,
+        "precision@10": 0.4,
+        "f1@10": 0.5714285714285715,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 57.91222429275513,
+        "num_retrieved": 5,
+        "num_expected": 4
+      },
+      "success": true
+    },
+    {
+      "command": "Activate security mode",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_15",
+        "device_34",
+        "device_14",
+        "device_22",
+        "device_25"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2",
+        "device_15",
+        "device_19",
+        "device_20",
+        "device_23",
+        "device_31"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 0.2,
+        "precision@10": 0.1,
+        "f1@10": 0.13333333333333333,
+        "mrr": 0.16666666666666666,
+        "coverage": 0.2,
+        "hit_rate": 1.0,
+        "latency": 80.50813937187195,
+        "num_retrieved": 10,
+        "num_expected": 5
+      },
+      "success": true
+    },
+    {
+      "command": "Make the bedroom comfortable for sleep",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_29",
+        "device_11",
+        "device_1"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_11",
+        "device_1"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 1.0,
+        "precision@3": 1.0,
+        "f1@3": 1.0,
+        "recall@5": 1.0,
+        "precision@5": 0.6,
+        "f1@5": 0.7499999999999999,
+        "recall@10": 1.0,
+        "precision@10": 0.3,
+        "f1@10": 0.4615384615384615,
+        "mrr": 1.0,
+        "coverage": 1.0,
+        "hit_rate": 1.0,
+        "latency": 43.665170669555664,
+        "num_retrieved": 3,
+        "num_expected": 3
+      },
+      "success": true
+    },
+    {
+      "command": "Prepare for movie time",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_21",
+        "device_22"
+      ],
+      "retrieved_ids": [
+        "device_29",
+        "device_8",
+        "device_6",
+        "device_24",
+        "device_2"
+      ],
+      "metrics": {
+        "recall@1": 0.0,
+        "precision@1": 0.0,
+        "f1@1": 0.0,
+        "recall@3": 0.0,
+        "precision@3": 0.0,
+        "f1@3": 0.0,
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "f1@5": 0.0,
+        "recall@10": 0.0,
+        "precision@10": 0.0,
+        "f1@10": 0.0,
+        "mrr": 0.0,
+        "coverage": 0.0,
+        "hit_rate": 0.0,
+        "latency": 41.96587252616882,
+        "num_retrieved": 5,
+        "num_expected": 2
+      },
+      "success": true
+    },
+    {
+      "command": "Get the study ready for work",
+      "category": "ambiguous",
+      "ground_truth_ids": [
+        "device_6",
+        "device_8",
+        "device_10"
+      ],
+      "retrieved_ids": [
+        "device_8",
+        "device_6",
+        "device_13",
+        "device_13",
+        "device_8",
+        "device_7"
+      ],
+      "metrics": {
+        "recall@1": 0.3333333333333333,
+        "precision@1": 1.0,
+        "f1@1": 0.5,
+        "recall@3": 0.6666666666666666,
+        "precision@3": 0.6666666666666666,
+        "f1@3": 0.6666666666666666,
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "f1@5": 0.5,
+        "recall@10": 0.6666666666666666,
+        "precision@10": 0.2,
+        "f1@10": 0.30769230769230765,
+        "mrr": 1.0,
+        "coverage": 0.6666666666666666,
+        "hit_rate": 1.0,
+        "latency": 48.71159315109253,
+        "num_retrieved": 6,
+        "num_expected": 3
+      },
+      "success": true
+    }
+  ]
+}

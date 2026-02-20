@@ -1,0 +1,114 @@
+{
+  "command": "Turn off the AC in the bedroom",
+  "expected_devices": ["device_11"],
+  "reasoning": "Direct reference to the AC in the bedroom - device_11 is the only AC unit in that room",
+  "category": "Explicit"
+}
+{
+  "command": "Set the family room temperature to 72 degrees",
+  "expected_devices": ["device_16"],
+  "reasoning": "While the command mentions family room, the only thermostat that can control temperature is in 1st Floor Hallway (device_16) which affects this area",
+  "category": "Implicit"
+}
+{
+  "command": "I want to watch TV in the living room",
+  "expected_devices": ["device_28", "device_32"],
+  "reasoning": "Both TVs in the living room (device_28 and device_32) are valid targets for this command",
+  "category": "Explicit"
+}
+{
+  "command": "Make the study brighter",
+  "expected_devices": ["device_6", "device_8", "device_45"],
+  "reasoning": "All light fixtures in the study should be adjusted to increase brightness",
+  "category": "Implicit"
+}
+{
+  "command": "Turn off all outlets in the family room",
+  "expected_devices": ["device_19", "device_20", "device_23", "device_46"],
+  "reasoning": "Targets all SmartPlugs in the family room",
+  "category": "Explicit"
+}
+{
+  "command": "Make the bedroom comfortable for sleep",
+  "expected_devices": ["device_1", "device_11", "device_29"],
+  "reasoning": "Involves multiple devices: heater, AC, and light that contribute to sleep comfort",
+  "category": "Ambiguous"
+}
+{
+  "command": "Check if there's any water leak in the kitchen",
+  "expected_devices": ["device_18"],
+  "reasoning": "Direct reference to the water leak sensor in the kitchen",
+  "category": "Explicit"
+}
+{
+  "command": "Prepare the living room for movie night",
+  "expected_devices": ["device_28", "device_32", "device_30", "device_31"],
+  "reasoning": "Involves TVs and smart plugs that might control ambient lighting or other entertainment devices",
+  "category": "Ambiguous"
+}
+{
+  "command": "Turn on the mirror in the bedroom",
+  "expected_devices": ["device_2"],
+  "reasoning": "Direct reference to the mirror switch in the bedroom",
+  "category": "Explicit"
+}
+{
+  "command": "Monitor the entrance",
+  "expected_devices": ["device_15"],
+  "reasoning": "References the smart lock at the entrance which can provide status updates",
+  "category": "Implicit"
+}
+{
+  "command": "Turn off my study monitor",
+  "expected_devices": ["device_10"],
+  "reasoning": "Direct reference to the smart monitor in the study",
+  "category": "Explicit"
+}
+{
+  "command": "I'm feeling hot in the living room",
+  "expected_devices": ["device_35"],
+  "reasoning": "Implies need for cooling, maps to the AC unit in the living room",
+  "category": "Implicit"
+}
+{
+  "command": "Check if anyone is in the Trinity Room",
+  "expected_devices": ["device_25"],
+  "reasoning": "Uses the motion sensor in Trinity Room to detect presence",
+  "category": "Implicit"
+}
+{
+  "command": "Secure the house",
+  "expected_devices": ["device_15", "device_34"],
+  "reasoning": "Involves door lock and security camera for home security",
+  "category": "Ambiguous"
+}
+{
+  "command": "Turn off all devices in the Study",
+  "expected_devices": ["device_7", "device_10", "device_13", "device_6", "device_8", "device_45"],
+  "reasoning": "References all controllable devices in the Study room",
+  "category": "Explicit"
+}
+{
+  "command": "Set up my workstation in Evangeline Room",
+  "expected_devices": ["device_5"],
+  "reasoning": "Involves the smart plug that might power work equipment",
+  "category": "Implicit"
+}
+{
+  "command": "Check for water damage risks",
+  "expected_devices": ["device_3", "device_18"],
+  "reasoning": "Involves all leak sensors in the house (laundry room and kitchen)",
+  "category": "Ambiguous"
+}
+{
+  "command": "Turn off all TVs in the house",
+  "expected_devices": ["device_21", "device_28", "device_32"],
+  "reasoning": "References all television devices across different rooms",
+  "category": "Explicit"
+}
+{
+  "command": "Make the house energy efficient",
+  "expected_devices": ["device_1", "device_11", "device_16", "device_35"],
+  "reasoning": "Involves all climate control devices (thermostats and ACs) for energy management",
+  "category": "Ambiguous"
+}

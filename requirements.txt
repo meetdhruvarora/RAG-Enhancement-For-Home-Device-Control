@@ -1,0 +1,17 @@
+# Neo4j Driver
+neo4j>=5.14.0
+
+# Embedding Model
+sentence-transformers>=2.2.2
+torch>=2.0.0
+
+# Google Gemini LLM
+google-generativeai>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0
+
+# Optional: for development
+ipython>=8.12.0
+

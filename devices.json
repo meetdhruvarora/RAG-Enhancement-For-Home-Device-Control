@@ -1,0 +1,206 @@
+[
+    {
+        "device_id": "device_32",
+        "name": "Samsung QN90AA 65 TV",
+        "type": "TV",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_5",
+        "name": "Wifi Smart Plug",
+        "type": "SmartPlug",
+        "room": "Evangeline Room"
+    },
+    {
+        "device_id": "device_35",
+        "name": "AC",
+        "type": "AirConditioner",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_2",
+        "name": "eWeLink Outlet Mirror",
+        "type": "Switch",
+        "room": "Bed Room"
+    },
+    {
+        "device_id": "device_13",
+        "name": "Kasa Study Plug",
+        "type": "SmartPlug",
+        "room": "Study"
+    },
+    {
+        "device_id": "device_19",
+        "name": "Family Room Sofa Outlet",
+        "type": "SmartPlug",
+        "room": "Family room"
+    },
+    {
+        "device_id": "device_20",
+        "name": "SmartThings Outlet",
+        "type": "SmartPlug",
+        "room": "Family room"
+    },
+    {
+        "device_id": "device_23",
+        "name": "SmartThings Outlet",
+        "type": "SmartPlug",
+        "room": "Family room"
+    },
+    {
+        "device_id": "device_29",
+        "name": "Philips Light",
+        "type": "Light",
+        "room": "Bed Room"
+    },
+    {
+        "device_id": "device_26",
+        "name": "Wifi Smart Plug 1",
+        "type": "SmartPlug",
+        "room": "Trinity Room"
+    },
+    {
+        "device_id": "device_45",
+        "name": "All Lights in Study",
+        "type": "Light",
+        "room": "Study"
+    },
+    {
+        "device_id": "device_1",
+        "name": "eWeLink Outlet Heater",
+        "type": "Heater",
+        "room": "Bed Room"
+    },
+    {
+        "device_id": "device_11",
+        "name": "AC",
+        "type": "AirConditioner",
+        "room": "Bed Room"
+    },
+    {
+        "device_id": "device_25",
+        "name": "Motion Sensor",
+        "type": "Sensor",
+        "room": "Trinity Room"
+    },
+    {
+        "device_id": "device_47",
+        "name": "All Lights in Living Room",
+        "type": "Light",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_30",
+        "name": "eWeLink Outlet",
+        "type": "SmartPlug",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_31",
+        "name": "SmartThings Outlet",
+        "type": "SmartPlug",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_6",
+        "name": "Samsung Bulb",
+        "type": "Light",
+        "room": "Bed Room"
+    },
+    {
+        "device_id": "device_8",
+        "name": "Philips Light",
+        "type": "Light",
+        "room": "Study"
+    },
+    {
+        "device_id": "device_3",
+        "name": "eWeLink Outlet Light",
+        "type": "Light",
+        "room": "Laundry room"
+    },
+    {
+        "device_id": "device_28",
+        "name": "Smart Plug",
+        "type": "SmartPlug",
+        "room": "Living Room"
+    },
+    {
+        "device_id": "device_10",
+        "name": "Park Family Ecobee",
+        "type": "Thermostat",
+        "room": "1st Floor Hallway"
+    },
+    {
+        "device_id": "device_16",
+        "name": "Park Family Ecobee Thermostat",
+        "type": "Thermostat",
+        "room": "1st Floor Hallway"
+    },
+    {
+        "device_id": "device_21",
+        "name": "Television",
+        "type": "TV",
+        "room": "Trinity Room"
+    },
+    {
+        "device_id": "device_17",
+        "name": "AC",
+        "type": "AirConditioner",
+        "room": "Trinity Room"
+    },
+    {
+        "device_id": "device_48",
+        "name": "All SmartPlugs in Living room",
+        "type": "SmartPlug",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_46",
+        "name": "All SmartPlugs and Lights in room",
+        "type": "Unknown",
+        "room": "Trinity Room"
+    },
+    {
+        "device_id": "device_27",
+        "name": "WiFi Router",
+        "type": "Router",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_15",
+        "name": "Door Lock",
+        "type": "Lock",
+        "room": "Entrance"
+    },
+    {
+        "device_id": "device_24",
+        "name": "Unknown",
+        "type": "Unknown",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_34",
+        "name": "Unknown",
+        "type": "Light",
+        "room": "Living room"
+    },
+    {
+        "device_id": "device_7",
+        "name": "Unknown",
+        "type": "SmartPlug",
+        "room": "Study"
+    },
+    {
+        "device_id": "device_14",
+        "name": "Unknown",
+        "type": "SmartPlug",
+        "room": "Study"
+    },
+    {
+    "device_id": "device_18",
+    "name": "Living Room Heater Outlet",
+    "type": "Heater",
+    "room": "Living room"
+    }
+]
